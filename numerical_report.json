@@ -1,0 +1,72 @@
+{
+    "z-ai": {
+        "total_requests_logged": 17,
+        "average_response_time_sec": 8.01,
+        "average_prompt_tokens": 1317.25,
+        "average_completion_tokens": 662.92,
+        "average_total_tokens": 1980.17
+    },
+    "deepinfra/fp4": {
+        "total_requests_logged": 10,
+        "average_response_time_sec": 16.83,
+        "average_prompt_tokens": 1452.9,
+        "average_completion_tokens": 933.8,
+        "average_total_tokens": 2386.7
+    },
+    "atlas-cloud/fp8": {
+        "total_requests_logged": 10,
+        "average_response_time_sec": 17.46,
+        "average_prompt_tokens": 2195.0,
+        "average_completion_tokens": 617.7,
+        "average_total_tokens": 2812.7
+    },
+    "mancer/fp8": {
+        "total_requests_logged": 10,
+        "average_response_time_sec": 11.48,
+        "average_prompt_tokens": 1620.0,
+        "average_completion_tokens": 526.1,
+        "average_total_tokens": 2146.1
+    },
+    "parasail/fp8": {
+        "total_requests_logged": 10,
+        "average_response_time_sec": 8.27,
+        "average_prompt_tokens": 1543.3,
+        "average_completion_tokens": 629.0,
+        "average_total_tokens": 2172.3
+    },
+    "siliconflow/fp8": {
+        "total_requests_logged": 10,
+        "average_response_time_sec": 7.64,
+        "average_prompt_tokens": 1594.6,
+        "average_completion_tokens": 557.0,
+        "average_total_tokens": 2151.6
+    },
+    "fireworks": {
+        "total_requests_logged": 10,
+        "average_response_time_sec": 8.23,
+        "average_prompt_tokens": 1591.8,
+        "average_completion_tokens": 525.8,
+        "average_total_tokens": 2117.6
+    },
+    "gmicloud/bf16": {
+        "total_requests_logged": 10,
+        "average_response_time_sec": 9.57,
+        "average_prompt_tokens": 1586.6,
+        "average_completion_tokens": 519.0,
+        "average_total_tokens": 2105.6
+    },
+    "baseten/fp4": {
+        "total_requests_logged": 10,
+        "average_response_time_sec": 8.77,
+        "average_prompt_tokens": 1584.6,
+        "average_completion_tokens": 557.9,
+        "average_total_tokens": 2142.5
+    },
+    "novita/bf16": {
+        "total_requests_logged": 10,
+        "average_response_time_sec": 8.66,
+        "average_prompt_tokens": 1591.9,
+        "average_completion_tokens": 536.9,
+        "average_total_tokens": 2128.8
+    }
+}

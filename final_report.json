@@ -1,0 +1,109 @@
+{
+    "summary_report": {
+        "cheapest_models": [
+            {
+                "name": "z-ai",
+                "average_total_tokens": 847.0,
+                "reason": "Uses the fewest tokens overall, making it the most cost-efficient option."
+            },
+            {
+                "name": "siliconflow/fp8",
+                "average_total_tokens": 848.6,
+                "reason": "Nearly identical low token usage, maintaining high efficiency."
+            },
+            {
+                "name": "novita/bf16",
+                "average_total_tokens": 856.2,
+                "reason": "Keeps total token usage below 900, still quite efficient."
+            }
+        ],
+        "fastest_models": [
+            {
+                "name": "z-ai",
+                "average_response_time_sec": 1.31,
+                "reason": "Fastest model by a clear margin, delivering near-instant responses."
+            },
+            {
+                "name": "novita/bf16",
+                "average_response_time_sec": 1.78,
+                "reason": "Very fast and efficient with minimal latency."
+            },
+            {
+                "name": "siliconflow/fp8",
+                "average_response_time_sec": 3.35,
+                "reason": "Maintains excellent speed with balanced performance."
+            }
+        ],
+        "slowest_models": [
+            {
+                "name": "atlas-cloud/fp8",
+                "average_response_time_sec": 35.36,
+                "reason": "Extremely slow, taking the longest time to respond."
+            },
+            {
+                "name": "parasail/fp8",
+                "average_response_time_sec": 24.93,
+                "reason": "Slower due to large completion sizes and heavier processing."
+            },
+            {
+                "name": "mancer/fp8",
+                "average_response_time_sec": 22.01,
+                "reason": "Moderately slow, likely due to complex output generation."
+            }
+        ],
+        "most_talkative_models": [
+            {
+                "name": "deepinfra/fp4",
+                "average_completion_tokens": 1148.8,
+                "reason": "Produces the longest and most detailed responses."
+            },
+            {
+                "name": "parasail/fp8",
+                "average_completion_tokens": 1082.2,
+                "reason": "Generates extended completions with rich content."
+            },
+            {
+                "name": "atlas-cloud/fp8",
+                "average_completion_tokens": 929.4,
+                "reason": "Produces lengthy responses, second only to the top two."
+            }
+        ],
+        "costliest_models": [
+            {
+                "name": "parasail/fp8",
+                "average_total_tokens": 1890.0,
+                "reason": "Consumes the highest number of tokens, making it the most expensive."
+            },
+            {
+                "name": "atlas-cloud/fp8",
+                "average_total_tokens": 1723.2,
+                "reason": "High token usage due to large prompts and completions."
+            },
+            {
+                "name": "gmicloud/bf16",
+                "average_total_tokens": 1491.0,
+                "reason": "Uses substantial tokens for detailed outputs."
+            }
+        ],
+        "best_overall_balance": [
+            {
+                "name": "fireworks",
+                "average_response_time_sec": 4.23,
+                "average_total_tokens": 1474.6,
+                "reason": "Balances speed, quality, and token use exceptionally well."
+            },
+            {
+                "name": "baseten/fp4",
+                "average_response_time_sec": 7.33,
+                "average_total_tokens": 1512.4,
+                "reason": "Provides stable and reasonably fast results with moderate cost."
+            },
+            {
+                "name": "gmicloud/bf16",
+                "average_response_time_sec": 17.36,
+                "average_total_tokens": 1491.0,
+                "reason": "Maintains decent speed and consistent quality at acceptable cost."
+            }
+        ]
+    }
+}
